@@ -1,0 +1,281 @@
+id,texto,etiqueta
+es-ES-2798,alexa pon la canción over the rainbow,play_music
+es-ES-4487,va a llover el martes,weather_query
+es-ES-9924,busca recetas de cocina,cooking_recipe
+es-ES-5707,escuchar mis favoritos,play_music
+es-ES-8449,establecer un recordatorio para el cumpleaños de mi hija,calendar_set
+es-ES-10090,me puedes conseguir una receta de atún,cooking_recipe
+es-ES-7549,quiero una reunión hasta las tres en punto,calendar_set
+es-ES-8415,agregue una reunión en la oficina con elías por tres de la tarde el martes,calendar_set
+es-ES-16873,envía un correo electrónico a noa por su cumpleaños,email_sendemail
+es-ES-8948,agregar evento para una reunión con james,calendar_set
+es-ES-5524,tiempo este momento,weather_query
+es-ES-7556,configurar mi calendario para recordarme que compre alimentos todos los viernes,calendar_set
+es-ES-10197,enseña me la mejor receta para los macarrones,cooking_recipe
+es-ES-5658,toca para mí la musica de el barrio,play_music
+es-ES-15950,responder al correo electrónico de pedro bermejo,email_sendemail
+es-ES-16501,por favor envía un correo a mi amigo juan cómo estás,email_sendemail
+es-ES-7774,agregar compras a mi calendario para mañana,calendar_set
+es-ES-250,estoy de humor para jazz ahora mismo y tú,play_music
+es-ES-16045,enviar correo electrónico salome para la mesa de apertura de oficinas,email_sendemail
+es-ES-7686,incluye a antonio y jesús en el calendario de festival,calendar_set
+es-ES-5465,me puedo poner mis chanclas hoy,weather_query
+es-ES-3401,pon la cancion mas conocida de david bustamante,play_music
+es-ES-9955,enséñame un video para hacer huevos con chorizo,cooking_recipe
+es-ES-16916,oye contesta un correo que he recibido,email_sendemail
+es-ES-1866,pronóstico del tiempo ahora,weather_query
+es-ES-3306,cómo está el pronóstico del tiempo para la semana,weather_query
+es-ES-7122,podrías repetir este evento,calendar_set
+es-ES-16630,envía una respuesta al ultimo correo electrónico,email_sendemail
+es-ES-3398,por favor ponga mi alarma para las cinco p. m.,alarm_set
+es-ES-8110,por favor añadir supervisión a mi calendario,calendar_set
+es-ES-3550,poner algo de led zepelín,play_music
+es-ES-16410,redactar el correo,email_sendemail
+es-ES-6127,me recomiendas un paraguas,weather_query
+es-ES-4116,pon mi playlist en modo aleatorio por favor,play_music
+es-ES-4692,ponme una canción de van halen,play_music
+es-ES-8825,envíame un recordatorio de mi reunión con tom el próximo viernes,calendar_set
+es-ES-4232,pon asereje de las ketchup,play_music
+es-ES-3146,reproducir la pista uno de mi lista de reproducción de david bowie,play_music
+es-ES-2917,reporte del tiempo semanal,weather_query
+es-ES-5578,voy a necesitar calcetines calientes en invierno por la mañana,weather_query
+es-ES-4909,pon canciones de damas desnudas,play_music
+es-ES-7778,recuerda me lo que voy a hacer yo el domingo por la tarde al,calendar_set
+es-ES-1589,va a estar soleado el próximo martes,weather_query
+es-ES-5074,cómo está el tiempo esta semana,weather_query
+es-ES-5650,preguntar por el tiempo de esta noche,weather_query
+es-ES-832,oye cuál es el tiempo previsto para mañana,weather_query
+es-ES-16593,este ultimo correo electrónico debe ser respondido lo mas rápido posible,email_sendemail
+es-ES-6151,quiero saber el tiempo para hoy,weather_query
+es-ES-3695,quiero una alarma para las tres hoy,alarm_set
+es-ES-9969,qué ingredientes se pueden usar en vez de azafran,cooking_recipe
+es-ES-5062,por favor ponme canciones de los ochenta,play_music
+es-ES-10182,cuántos huevos se necesita para una tortilla,cooking_recipe
+es-ES-8730,programa un recordatorio en mi calendario para mi reunión del veinticinco de marzo,calendar_set
+es-ES-7955,poner este evento en un patrón de repetición en mi calendario,calendar_set
+es-ES-1962,hola google pon mi lista de reproducción wacky en mi aplicación gaana,play_music
+es-ES-7542,por favor recuérdame sobre esto mañana,calendar_set
+es-ES-6059,pon música rap,play_music
+es-ES-279,cuál es el pronóstico del tiempo de hoy en madrid,weather_query
+es-ES-7262,crea un recordatorio de notificación para la reunión de mañana,calendar_set
+es-ES-4452,pon canciones,play_music
+es-ES-4132,dime el porcentaje de la posibilidad de lluvia en seattle washington por hoy,weather_query
+es-ES-15911,preparar el correo para susan,email_sendemail
+es-ES-1549,va a llover esta semana,weather_query
+es-ES-1719,pon alarma sólo el lunes por la mañana a las seis de la mañana,alarm_set
+es-ES-8037,recuérdame algo en algún momento,calendar_set
+es-ES-7567,cumpleaños,calendar_set
+es-ES-576,pon todo por playlist,play_music
+es-ES-4312,hará menos de diez grados en madrid,weather_query
+es-ES-3631,oye google ponme algo de música jazz,play_music
+es-ES-17019,componer una respuesta al último correo electrónico,email_sendemail
+es-ES-4928,pon mi banda sonora,play_music
+es-ES-3852,qué tipo de tiempo hay en benalmádena málaga ahora mismo,weather_query
+es-ES-16591,acabo de recibir un correo de jaime y necesito contestarle ahora,email_sendemail
+es-ES-8079,establecer un recordatorio en una hora para que mi pan se hornee,calendar_set
+es-ES-9795,reanuda nacido para correr,play_music
+es-ES-6974,tengo una función en madrid mañana recuérda lo,calendar_set
+es-ES-16989,por favor di al email que me ha enviado jorge que necesito el dinero ahora es urgente,email_sendemail
+es-ES-5837,dime el tiempo de esta semana,weather_query
+es-ES-6289,oye como está el tiempo hoy,weather_query
+es-ES-1542,el sol está brillando con fuerza tendremos este tiempo el resto del día,weather_query
+es-ES-5301,qué tiempo hará el veinte de marzo de dos mil diecisiete,weather_query
+es-ES-9187,investigar a los clientes que asistirán a la reunión,calendar_set
+es-ES-4081,quiero poner una alarma cuando conduzca a casa mañana para recordar que debo pasar por la tienda y comprar comida,alarm_set
+es-ES-6964,puedes recordar mi próxima reunión con mi jefe una hora antes de que suceda,calendar_set
+es-ES-16535,puedes escribir un correo electrónico a julia,email_sendemail
+es-ES-10049,dime como se hace un sandwich de jamón y queso,cooking_recipe
+es-ES-4689,sabes el tiempo,weather_query
+es-ES-7666,marcarás que tengo una reunión con alejandro mañana a las tres,calendar_set
+es-ES-6936,recuérdame que tome mi medicina a las nueve a. m.,calendar_set
+es-ES-2931,pon si fuera ella luego,play_music
+es-ES-6116,información del tiempo de esta semana,weather_query
+es-ES-7654,marcar el veinte de abril como el cumpleaños de mi hermano,calendar_set
+es-ES-6865,programa una notificación para la reunión de mañana a las diez,calendar_set
+es-ES-16891,enviar a john smith y un correo electrónico,email_sendemail
+es-ES-6902,programa un recordatorio para el cambio de aceite el mes que viene,calendar_set
+es-ES-7044,recuerda me que empiece a prepararme a las cinco de la tarde por favor,calendar_set
+es-ES-6093,debería abrir el techo solar,weather_query
+es-ES-10177,cómo cocinar espaguetis de calabaza,cooking_recipe
+es-ES-8553,añade una reunión con tom a mi calendario para las nueve de la mañana,calendar_set
+es-ES-8640,quiero escribir una nota en mi calendario para el evento de mañana en la biblioteca,calendar_set
+es-ES-2531,alexa pon mi canción de rap y rock una tras otra,play_music
+es-ES-5085,cuál esl pronóstico del tiempo para el sábado,weather_query
+es-ES-7718,envíen una invitación a la reunión al señor vigo para la reunión de este viernes y bloquear mi calendario para el viernes por la tarde,calendar_set
+es-ES-9923,cuánto tiempo debo hervir un huevo,cooking_recipe
+es-ES-4040,pon la canción que yo escucho más,play_music
+es-ES-4587,pon mis favoritos,play_music
+es-ES-16419,por favor en via un correo electrónico al tío jose que diga si lo puedo hacer,email_sendemail
+es-ES-7655,añade un recordatorio para el veinte de abril por el cumpleaños de mi hermano,calendar_set
+es-ES-2134,despiertame,alarm_set
+es-ES-3546,me gustaria escuchar música jazz,play_music
+es-ES-3400,pon una versión en vivo de elton john,play_music
+es-ES-4152,por favor por la cancion quiereme,play_music
+es-ES-2334,añadir alarma para mañana por la mañana a las seis de la mañana,alarm_set
+es-ES-764,cuál es el pronóstico del tiempo para esta semana,weather_query
+es-ES-1121,pon señorita de abraham mateo,play_music
+es-ES-5797,debería ponerme el impermeable antes de salir,weather_query
+es-ES-3503,cómo está el tiempo en cáceres,weather_query
+es-ES-10078,qué debería de cocinar para la merienda,cooking_recipe
+es-ES-8880,establece un recordatorio sobre la reunión de mañana a las nueve de la mañana,calendar_set
+es-ES-8414,recuérdame ir a cenar con josé el viernes a las cinco de la tarde,calendar_set
+es-ES-16166,puedes responder a ana que yo estaré ocupado con los proyectos durante las próximas tres semanas,email_sendemail
+es-ES-612,por favor borra la alarma despertador a las ocho de la mañana el próximo sábado,alarm_set
+es-ES-2423,dime el pronóstico del tiempo para hoy de madrid,weather_query
+es-ES-16613,envía un correo al jefe diciendo que llegare tarde,email_sendemail
+es-ES-2709,necesito escuchar algunas canciones tristes hoy,play_music
+es-ES-4524,olly pronóstico del tiempo para hoy,weather_query
+es-ES-3714,reproduce mi lista de reproducción comenzando desde abajo,play_music
+es-ES-7970,recuérdame la boda a tiempo para comprar un regalo,calendar_set
+es-ES-8568,enviarás una invitación de calendario a juan y elena para el brunch a las once de la mañana del martes,calendar_set
+es-ES-3727,poner a los mejores amigos de yelawolf,play_music
+es-ES-2679,la temperatura va a ser igual o va a hacer más frío,weather_query
+es-ES-16559,envía una respuesta al correo que marco ha enviado esta mañana con escrito cuatrocientos treinta,email_sendemail
+es-ES-10217,encuentre la receta para paella en la aplicación de cocina cookingforu,cooking_recipe
+es-ES-393,pon una canción retro en mi playlist,play_music
+es-ES-9156,recordar,calendar_set
+es-ES-8474,agregue la fiesta de cumpleaños de miriam para mañana a las dos p. m. en avenida ciento veintitrés en mi calendario,calendar_set
+es-ES-7767,agregue práctica al calendario el cuatro de febrero en parque del rey a las dos de la tarde,calendar_set
+es-ES-17042,escribe un correo para maria diaz arroba yahoo punto com,email_sendemail
+es-ES-2271,por favor pon canciones que yo he comprado y puesto en favoritos,play_music
+es-ES-8206,no dejes que me olvide de comprarle un regalo a mi hermana,calendar_set
+es-ES-16754,dicta un correo electrónico,email_sendemail
+es-ES-15957,envia correo electrónico a alicia para hacerle saber que vamos de camino,email_sendemail
+es-ES-6083,crea una alarma para hoy a las diez a.m,alarm_set
+es-ES-6178,debería ponerme una chaqueta,weather_query
+es-ES-16780,enviar correo electrónico a juanpedro arroba gmail punto com,email_sendemail
+es-ES-9112,agrega esto en mi calendario,calendar_set
+es-ES-1655,va a nevar mañana al mediodía,weather_query
+es-ES-10132,cuánto tiempo debería de cocinar un bacalao a medio punto,cooking_recipe
+es-ES-6764,recuérdame fregar las ventanas,calendar_set
+es-ES-9656,ponme una canción alegre a través de tus altavoces,play_music
+es-ES-9986,hirviendo,cooking_recipe
+es-ES-951,cómo está el tiempo ahora mismo en madrid,weather_query
+es-ES-16938,contesta al correo electrónico de juan,email_sendemail
+es-ES-16698,escribe una respuesta al correo electrónico de mi madre,email_sendemail
+es-ES-17113,crear correo electrónico a julia,email_sendemail
+es-ES-15942,enviar este correo electrónico para responder a los últimos correos electrónicos,email_sendemail
+es-ES-8280,necesito establecer un recordatorio el quince de marzo,calendar_set
+es-ES-16519,necesito añadir un nuevo correo electrónico a mis contactos,email_sendemail
+es-ES-7596,por favor programe una reunión con david en bar imperfecto al mediodía,calendar_set
+es-ES-7894,dame una actualización sobre las elecciones en una hora,calendar_set
+es-ES-5683,pon mi playlist canciones de fiesta,play_music
+es-ES-7843,avísame en dos horas que tengo que irme para mi clases de violín que es a las cuatro p. m. en conservatorio,calendar_set
+es-ES-2573,pon mi lista de spotify de baile,play_music
+es-ES-10072,cuál son los tiempos de horno para un pollo,cooking_recipe
+es-ES-7449,por favor programe una reunión con esta persona,calendar_set
+es-ES-2564,por favor pon la alamar para el próximo viernes a las seis y media de la mañana,alarm_set
+es-ES-3761,levántame a las ocho de la mañana,alarm_set
+es-ES-8541,recuérdame por favor,calendar_set
+es-ES-10100,sabes la receta del risotto,cooking_recipe
+es-ES-8125,crea un evento reunión en mi calendario,calendar_set
+es-ES-16886,responder a este correo,email_sendemail
+es-ES-4273,reproducir la canción aces high,play_music
+es-ES-6039,lloverá mañana,weather_query
+es-ES-16701,me gustaría responder al correo electrónico de sarah,email_sendemail
+es-ES-17151,mi amigo juan me ha enviado una tarjeta de invitación a su casa nueva dile gracias en su email,email_sendemail
+es-ES-614,empieza la playlist,play_music
+es-ES-5328,rock,play_music
+es-ES-5955,qué segura es la ciudad en lo que respecta a la ley y el orden,weather_query
+es-ES-3780,pon mi lista de reproducción de amor de medianoche,play_music
+es-ES-3911,quiero escuchar cualquier cancion que tenga un grammy este año,play_music
+es-ES-884,pon alarma a las ocho de la mañana,alarm_set
+es-ES-16496,enviar un correo electrónico de repetición,email_sendemail
+es-ES-151,juega de nuevo por favor,play_music
+es-ES-16072,envíale un correo electrónico a mi jefe diciéndole que llegaré tarde hoy debido a una emergencia y discúlpate con él por faltar a la reunión,email_sendemail
+es-ES-5414,pondrás la música,play_music
+es-ES-4377,qué tiempo hace ahora,weather_query
+es-ES-3694,necesito una alarma para mañana a las cinco y media de la mañana,alarm_set
+es-ES-9918,cómo hago para hacer pizza,cooking_recipe
+es-ES-15906,responde gracias a juan,email_sendemail
+es-ES-16872,busca a lucia en mis contactos y envíale un correo electrónico,email_sendemail
+es-ES-6542,es el queso fresco mejor que el curado,cooking_recipe
+es-ES-10061,qué podría hacer para cenar,cooking_recipe
+es-ES-1108,mi deseo es escuchar algo de música country,play_music
+es-ES-8100,envía un correo para postponer mis citas,email_sendemail
+es-ES-1115,coordina todas las canciones del género pop,play_music
+es-ES-15845,cómo ha llegado a nosotros,email_sendemail
+es-ES-174,poner alarma despertador el jueves a las siete de la mañana,alarm_set
+es-ES-16296,envía un correo electrónico a mamá para decirle que la fiesta de cumpleaños de daniela es el domingo,email_sendemail
+es-ES-3338,informe del tiempo de bilbao,weather_query
+es-ES-10166,busca una receta de tarta de manzana,cooking_recipe
+es-ES-1994,puedes abrir mi itunes,play_music
+es-ES-9942,todo lo que hay en una tarta de santiago,cooking_recipe
+es-ES-5347,tocar música techno,play_music
+es-ES-1123,después pon sorry de justin bieber,play_music
+es-ES-2220,tiempo en toledo,weather_query
+es-ES-6172,son las gafas de sol una buena opción para hoy,weather_query
+es-ES-16297,envía un correo a juan para decirle gracias,email_sendemail
+es-ES-391,reproducir una canción aleatoria de mi lista de reproducción,play_music
+es-ES-5996,necesitaré mis botas de nieve esta tarde,weather_query
+es-ES-4319,tengo que levantarme a las diez mañana,alarm_set
+es-ES-1458,cuánto calor hace en extremadura,weather_query
+es-ES-6024,debería ponerme una sudadera o un abrigo para irme a trabajar hoy,weather_query
+es-ES-5043,poner mi alarma a las doce del mediodía,alarm_set
+es-ES-16430,por favor envía a mamá y a papá un email preguntándoles cómo están,email_sendemail
+es-ES-4680,debería ponerme sandalias o zapatos con calcetines,weather_query
+es-ES-16401,escribe un correo electrónico a daniel hola que planes tienes hoy,email_sendemail
+es-ES-5568,poner alarma a las nueve de la mañana el próximo domingo,alarm_set
+es-ES-4436,qué chaqueta debería ponerme,weather_query
+es-ES-16005,enviar correo electrónico a jose arroba gmail punto com,email_sendemail
+es-ES-0,despiértame a las cinco de la mañana esta semana,alarm_set
+es-ES-512,conseguir marcas,weather_query
+es-ES-10023,qué necesito para hacer cordero asado,cooking_recipe
+es-ES-17043,envía un correo electrónico a juan arroba hotmail punto com,email_sendemail
+es-ES-16624,necesito que envíes un correo electronico a movistar sobre cuestiones de mi servicio,email_sendemail
+es-ES-2611,pronóstico del tiempo actual,weather_query
+es-ES-16162,enviar respuesta,email_sendemail
+es-ES-5365,poner la alarma a las seis a. m.,alarm_set
+es-ES-5051,pon una nueva alarma,alarm_set
+es-ES-10107,necesito una receta del pastel de verduras,cooking_recipe
+es-ES-10105,cuánto tiempo tengo que cocinar un filete a medio punto,cooking_recipe
+es-ES-9979,cocína me un poco de avena,cooking_recipe
+es-ES-17148,alexa contesta al correo con el siguiente contenido hola a ti,email_sendemail
+es-ES-16280,por favor envía un correo a ana quién está ahí en mi lista de familia y amigos,email_sendemail
+es-ES-10156,necesito saber como hacer pimientos rellenos,cooking_recipe
+es-ES-16961,responder con,email_sendemail
+es-ES-17123,formulario de correo electrónico para el vicepresidente regional,email_sendemail
+es-ES-10216,busca para comprar en la web moldes para muffins,cooking_recipe
+es-ES-9930,cuánto tiempo debo hervir el huevo,cooking_recipe
+es-ES-5475,necesito que me levantes a las seis de la mañana,alarm_set
+es-ES-9931,olly cuánto tiempo necesito para hervir un huevo,cooking_recipe
+es-ES-9977,por favor busca en internet y muestra los videos de youtube adecuados para cocinar comidas italianas,cooking_recipe
+es-ES-10171,cuál es la receta de la tortilla de patatas,cooking_recipe
+es-ES-10048,cómo se cocina el pavo,cooking_recipe
+es-ES-10213,muestra las recetas famosas de huevos duros,cooking_recipe
+es-ES-10226,dime la receta para preparar la pasta,cooking_recipe
+es-ES-8867,solo configure la alarma para recordatorio,alarm_set
+es-ES-9952,dame un tutorial de cocina,cooking_recipe
+es-ES-10220,qué ingredientes necesito para hornear una tarta grande,cooking_recipe
+es-ES-533,poner una alarma a las nueve de la mañana,alarm_set
+es-ES-9976,hey robot dime la lista de los ingredientes para el marmitako,cooking_recipe
+es-ES-4848,despiértame en treinta minutos,alarm_set
+es-ES-5623,alarma diez de la mañana,alarm_set
+es-ES-9961,cuál es la mejor temperatura del horno para asar patatas,cooking_recipe
+es-ES-10019,por favor díme como se hacen doce galletas de avena,cooking_recipe
+es-ES-14648,receta por favor,cooking_recipe
+es-ES-10055,cuál es la receta del pollo frito,cooking_recipe
+es-ES-10080,vamos cocinemos albondigas juntos,cooking_recipe
+es-ES-10097,me gustaría una hamburguesa con queso,cooking_recipe
+es-ES-3213,poner una nueva alarma para esa hora,alarm_set
+es-ES-9966,cuál es la forma más fácil para hacer pasta,cooking_recipe
+es-ES-9940,búscame la receta de la tarta de chocolate,cooking_recipe
+es-ES-10224,debe ser el gusto,cooking_recipe
+es-ES-8731,ponga una alarma repetida para recordar el evento de facebook que tengo que asistir en el siete de abril,alarm_set
+es-ES-10150,como hacer taco,cooking_recipe
+es-ES-10076,se puede sustituir el bicarbonato de sodio por polvo por polvo para hornear,cooking_recipe
+es-ES-10016,procedimiento de cocción del cordero asado en cinco frases es lo que,cooking_recipe
+es-ES-940,enciende mi alarma de la mañana,alarm_set
+es-ES-939,poner mi alarma a las siete de la mañana,alarm_set
+es-ES-4601,dime cuándo son las cinco de la tarde,alarm_set
+es-ES-5635,asegurarse de que tengo que levantarme alas seis de la mañana,alarm_set
+es-ES-1913,despiértame a las cinco de la mañana,alarm_set
+es-ES-4930,activa alarma a las tres y media de la tarde hoy,alarm_set
+es-ES-1982,poner alarma a las seis y media de la mañana,alarm_set
+es-ES-4654,poner una alarma a las seis y media de la mañana,alarm_set
+es-ES-5082,nueva alarma a las seis de la mañana,alarm_set
+es-ES-2166,pon una alarma para mañana a las seis de la mañana,alarm_set
+es-ES-8882,pon una alarma para la reunión con jaime a las siete hoy,alarm_set
+es-ES-2167,despiértame en media hora,alarm_set
+es-ES-5292,fijar alarma,alarm_set
+es-ES-8741,pon alerta para las dos de la tarde,alarm_set
