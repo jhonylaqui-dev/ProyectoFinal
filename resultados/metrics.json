@@ -1,0 +1,26 @@
+{
+  "particion": "test",
+  "modo": "simple",
+  "n": 280,
+  "exactitud": 0.91785714,
+  "macro_f1": 0.91673773,
+  "perdida": 0.31732715,
+  "epoca_seleccionada": 14,
+  "epocas_solicitadas": 14,
+  "lote": 16,
+  "tasa": 0.0015,
+  "semilla": 42,
+  "cambio_encoder_l2": 8.37764906,
+  "sha256_base": "32b0069b3402b36019215f0738afd41734ac8f3d7aa5c10014626b17d22d0232",
+  "sha256_train": "080a6ecc7ac33ce6e125c69011b5a45d2a62b6e77c5a708ab53f3fb1066f78a8",
+  "sha256_valid": "bbf7655d4e4265a094c86ae75bd47fb61f6a495e55f3d16810133c09b82bafad",
+  "sha256_test": "fb735b3e6546ce965c93837bedc3d601978b03c42014e4607826409fc5b29d5f",
+  "por_clase": [
+    {"etiqueta": "alarm_set", "soporte": 40, "precision": 0.91891892, "recall": 0.85000000, "f1": 0.88311688},
+    {"etiqueta": "calendar_set", "soporte": 48, "precision": 0.88461538, "recall": 0.95833333, "f1": 0.92000000},
+    {"etiqueta": "cooking_recipe", "soporte": 48, "precision": 0.85416667, "recall": 0.85416667, "f1": 0.85416667},
+    {"etiqueta": "email_sendemail", "soporte": 48, "precision": 1.00000000, "recall": 0.97916667, "f1": 0.98947368},
+    {"etiqueta": "play_music", "soporte": 48, "precision": 0.92000000, "recall": 0.95833333, "f1": 0.93877551},
+    {"etiqueta": "weather_query", "soporte": 48, "precision": 0.93478261, "recall": 0.89583333, "f1": 0.91489362}
+  ]
+}
