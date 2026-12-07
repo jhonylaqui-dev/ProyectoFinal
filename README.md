@@ -141,6 +141,18 @@ Referencias del diseño [Attention Is All You Need](https://arxiv.org/abs/1706.0
 - Track: **D · MASSIVE (es-ES)**, seis intenciones. Justificación y particiones en [docs/arquitectura.md](docs/arquitectura.md) y [data/README.md](data/README.md).
 - Integrantes: Jhony Laqui (jhonylaqui-dev), Orcoapaza Ccasa Cristhofer Eddy (Haku-Ar) y Yocafry Salcedo Clavijo (Yocafry).
 - TAD informal y formal: [docs/tad_informal.md](docs/tad_informal.md) · [docs/tad_formal.md](docs/tad_formal.md).
+- Informe de una página (PDF): [INFORME_TransformerDS.pdf](INFORME_TransformerDS.pdf).
 - Complejidad: [docs/complejidad.md](docs/complejidad.md).
 - Guía de sustentación: [docs/DEFENSA.md](docs/DEFENSA.md).
 - Pruebas de las estructuras: `java -jar transformer-ds.jar verificar` (7/7).
+
+## Flujo del proceso y product pipeline
+
+**Flujo:** el usuario escribe una solicitud, entra a la **cola** de pendientes, el **Transformer** la clasifica en una de seis intenciones, el resultado se apila en el **historial (pila)** y se indexa por ID en el **ABB** y el **AVL**, desde donde el menú permite buscar, mostrar y eliminar. En el entrenamiento, el CSV pasa por la **lista enlazada**, el **arreglo** de etiquetas y el ajuste fino, y la evaluación llena la **matriz de confusión**.
+
+| Fase | Qué se hizo |
+|---|---|
+| Brainstorming | Elección del Track D (MASSIVE), asignación de cada estructura a un problema y contratos TAD informal y formal. |
+| Development | Implementación repartida entre los tres integrantes, menú en consola y 18 commits (6 por integrante). |
+| Testing | `verificar` 7/7, tres pruebas propias en `src/test`, y en test 280 casos con exactitud 91.79 % y macro-F1 0.9167. |
+| Launch | Repositorio público en GitHub, este README, documentación en `docs/` y el informe PDF de una página. |
