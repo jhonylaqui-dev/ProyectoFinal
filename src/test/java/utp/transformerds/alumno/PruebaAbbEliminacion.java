@@ -4,7 +4,7 @@ import utp.transformerds.ds.Resultado;
 import utp.transformerds.ds.Solicitud;
 
 /** Prueba de IndiceAbb: árbol vacío y eliminación de hoja, un hijo y dos hijos. */
-public final class PruebaAbb {
+public final class PruebaAbbEliminacion {
     private static void verificar(boolean condicion, String mensaje) {
         if (!condicion) throw new AssertionError(mensaje);
     }
@@ -69,6 +69,6 @@ public final class PruebaAbb {
         for (long id : new long[]{30, 35, 60, 80}) verificar(abb.eliminar(id), "vaciar " + id);
         verificar(abb.cantidad() == 0 && abb.altura() == 0 && abb.enOrden().length == 0, "árbol vaciado");
 
-        System.out.println("PruebaAbb: OK");
+        System.out.println("PruebaAbbEliminacion: OK");
     }
 }
