@@ -6,7 +6,7 @@ Clasifica solicitudes de un asistente en español. El motor de IA está listo pa
 
 ## Primer arranque
 
-1. Descomprime el ZIP.
+1. Clona el repositorio y ejecuta `java Compilar.java` para generar `transformer-ds.jar`.
 2. Abre PowerShell, CMD o la terminal del IDE en la carpeta que contiene `transformer-ds.jar`.
 3. Comprueba que tienes Java 17 o superior y ejecuta la demo.
 
@@ -28,7 +28,7 @@ java Compilar.java
 java -jar transformer-ds.jar verificar
 ```
 
-El ZIP incluye un JAR listo para la primera ejecución. `Compilar.java` lo reconstruye a partir del código fuente. Las siete pruebas de estructuras empiezan pendientes. Reportan una línea por estructura y código de salida 2 mientras quede alguna pendiente.
+`Compilar.java` genera `transformer-ds.jar` a partir del código fuente. Las siete pruebas de estructuras reportan una línea por estructura y pasan 7/7 con `verificar`.
 
 Para abrirlo en IntelliJ, Eclipse o NetBeans, importa la carpeta como proyecto Maven. Con Maven instalado puedes empaquetar y ejecutar así. Maven puede descargar sus plugins durante la primera compilación.
 
@@ -43,7 +43,7 @@ Las rutas Java se encuentran bajo `src/main/java/utp/transformerds/`.
 
 | Carpeta o archivo | Contenido |
 |---|---|
-| `alumno/` | Siete clases con TODO. Aquí se implementan las estructuras. |
+| `alumno/` | Siete clases con las estructuras implementadas por el equipo. |
 | `ds/Estructuras.java` | Interfaces que conectan las implementaciones con el pipeline. |
 | `ds/Referencia.java` | Adaptadores de Java para ejecutar la demo desde el primer día. |
 | `ai/` | Tokenizador, Transformer, preentrenamiento, ajuste, predicción y evaluación provistos. |
@@ -141,6 +141,18 @@ Referencias del diseño [Attention Is All You Need](https://arxiv.org/abs/1706.0
 - Track: **D · MASSIVE (es-ES)**, seis intenciones. Justificación y particiones en [docs/arquitectura.md](docs/arquitectura.md) y [data/README.md](data/README.md).
 - Integrantes: Jhony Laqui (jhonylaqui-dev), Orcoapaza Ccasa Cristhofer Eddy (Haku-Ar) y Yocafry Salcedo Clavijo (Yocafry).
 - TAD informal y formal: [docs/tad_informal.md](docs/tad_informal.md) · [docs/tad_formal.md](docs/tad_formal.md).
+- Informe de una página (PDF): [INFORME_TransformerDS.pdf](INFORME_TransformerDS.pdf).
 - Complejidad: [docs/complejidad.md](docs/complejidad.md).
 - Guía de sustentación: [docs/DEFENSA.md](docs/DEFENSA.md).
 - Pruebas de las estructuras: `java -jar transformer-ds.jar verificar` (7/7).
+
+## Flujo del proceso y product pipeline
+
+**Flujo:** el usuario escribe una solicitud, entra a la **cola** de pendientes, el **Transformer** la clasifica en una de seis intenciones, el resultado se apila en el **historial (pila)** y se indexa por ID en el **ABB** y el **AVL**, desde donde el menú permite buscar, mostrar y eliminar. En el entrenamiento, el CSV pasa por la **lista enlazada**, el **arreglo** de etiquetas y el ajuste fino, y la evaluación llena la **matriz de confusión**.
+
+| Fase | Qué se hizo |
+|---|---|
+| Brainstorming | Elección del Track D (MASSIVE), asignación de cada estructura a un problema y contratos TAD informal y formal. |
+| Development | Implementación repartida entre los tres integrantes, menú en consola y 18 commits (6 por integrante). |
+| Testing | `verificar` 7/7, tres pruebas propias en `src/test`, y en test 280 casos con exactitud 91.79 % y macro-F1 0.9167. |
+| Launch | Repositorio público en GitHub, este README, documentación en `docs/` y el informe PDF de una página. |
