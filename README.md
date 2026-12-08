@@ -6,7 +6,7 @@ Clasifica solicitudes de un asistente en español. El motor de IA está listo pa
 
 ## Primer arranque
 
-1. Descomprime el ZIP.
+1. Clona el repositorio y ejecuta `java Compilar.java` para generar `transformer-ds.jar`.
 2. Abre PowerShell, CMD o la terminal del IDE en la carpeta que contiene `transformer-ds.jar`.
 3. Comprueba que tienes Java 17 o superior y ejecuta la demo.
 
@@ -28,7 +28,7 @@ java Compilar.java
 java -jar transformer-ds.jar verificar
 ```
 
-El ZIP incluye un JAR listo para la primera ejecución. `Compilar.java` lo reconstruye a partir del código fuente. Las siete pruebas de estructuras empiezan pendientes. Reportan una línea por estructura y código de salida 2 mientras quede alguna pendiente.
+`Compilar.java` genera `transformer-ds.jar` a partir del código fuente. Las siete pruebas de estructuras reportan una línea por estructura y pasan 7/7 con `verificar`.
 
 Para abrirlo en IntelliJ, Eclipse o NetBeans, importa la carpeta como proyecto Maven. Con Maven instalado puedes empaquetar y ejecutar así. Maven puede descargar sus plugins durante la primera compilación.
 
@@ -43,7 +43,7 @@ Las rutas Java se encuentran bajo `src/main/java/utp/transformerds/`.
 
 | Carpeta o archivo | Contenido |
 |---|---|
-| `alumno/` | Siete clases con TODO. Aquí se implementan las estructuras. |
+| `alumno/` | Siete clases con las estructuras implementadas por el equipo. |
 | `ds/Estructuras.java` | Interfaces que conectan las implementaciones con el pipeline. |
 | `ds/Referencia.java` | Adaptadores de Java para ejecutar la demo desde el primer día. |
 | `ai/` | Tokenizador, Transformer, preentrenamiento, ajuste, predicción y evaluación provistos. |
